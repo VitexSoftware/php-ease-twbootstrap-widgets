@@ -22,7 +22,7 @@ use Ease\TWB\Widgets\BrowsingHistory;
  */
 class BrowsingHistoryTest extends \PHPUnit\Framework\TestCase
 {
-    protected History $object;
+    protected BrowsingHistory $object;
 
     /**
      * Sets up the fixture, for example, opens a network connection.

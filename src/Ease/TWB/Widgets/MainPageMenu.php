@@ -20,12 +20,12 @@ class MainPageMenu extends \Ease\Html\DivTag
     /**
      * Sem se přidávají položky.
      */
-    public \Ease\Html\DivTag $row = null;
+    public ?\Ease\Html\DivTag $row = null;
 
     /**
      * Rámeček nabídky.
      */
-    public \Ease\Html\DivTag $well = null;
+    public ?\Ease\Html\DivTag $well = null;
 
     public function __construct()
     {
